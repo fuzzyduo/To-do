@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">To-Do Mogg</string>
+    <string name="main_title">Мои дела</string>
+    <string name="stats_title">Статистика</string>
+    <string name="settings_title">Настройки</string>
+    <string name="author_title">Автор</string>
+    <string name="detail_title">Детали задачи</string>
+    <string name="back">Назад</string>
+    <string name="done_counter">Выполнено: %1$d из %2$d</string>
+    <string name="task_meta">%1$s · %2$s</string>
+    <string name="mark_done">Отметить выполненной: %1$s</string>
+    <string name="mark_active">Вернуть в работу: %1$s</string>
+    <string-array name="affirmations">
+        <item>Ты справишься! 💪</item>
+        <item>Маленькие шаги ведут к большим целям.</item>
+        <item>Сегодня отличный день, чтобы всё успеть!</item>
+        <item>Не откладывай на завтра то, что можно сделать сейчас.</item>
+        <item>Ты — молодец! Не забывай отдыхать.</item>
+        <item>Глаза боятся, а руки делают.</item>
+        <item>Верь в себя, и всё получится! ✨</item>
+    </string-array>
+</resources>

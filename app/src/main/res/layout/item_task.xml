@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="9dp"
+    android:minHeight="68dp"
+    android:paddingHorizontal="10dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_card"
+    android:clickable="true"
+    android:focusable="true">
+    <ImageButton
+        android:id="@+id/taskCheck"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:padding="13dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_circle"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        app:tint="?attr/colorPrimary" />
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingVertical="8dp">
+        <TextView
+            android:id="@+id/taskTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary" />
+        <TextView
+            android:id="@+id/taskMeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:textColor="@color/text_done" />
+    </LinearLayout>
+    <ImageView
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginHorizontal="5dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_arrow" />
+</LinearLayout>

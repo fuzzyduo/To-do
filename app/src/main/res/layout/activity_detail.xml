@@ -1,0 +1,48 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp"
+        android:focusableInTouchMode="true">
+        <ImageButton android:id="@+id/btnBack"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:src="@drawable/ic_back" android:contentDescription="@string/back"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+        <TextView android:id="@+id/tvDetailTitle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="28sp" android:fontFamily="serif"
+            android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="9dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Название" android:textColor="@color/text_primary" android:labelFor="@id/editTitle"
+            android:textSize="15sp" android:layout_marginTop="19dp" />
+        <EditText android:id="@+id/editTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:layout_marginTop="6dp" android:maxLength="120"
+            android:inputType="textCapSentences" android:selectAllOnFocus="false"
+            android:background="@drawable/bg_edit_text" android:textColor="@color/text_primary"
+            android:paddingHorizontal="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Приоритет" android:textColor="@color/text_primary" android:labelFor="@id/spinnerPriority"
+            android:textSize="15sp" android:layout_marginTop="16dp" />
+        <Spinner android:id="@+id/spinnerPriority"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginTop="6dp" android:background="@drawable/bg_edit_text" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Сложность" android:textColor="@color/text_primary" android:labelFor="@id/spinnerDifficulty"
+            android:textSize="15sp" android:layout_marginTop="16dp" />
+        <Spinner android:id="@+id/spinnerDifficulty"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginTop="6dp" android:background="@drawable/bg_edit_text" />
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="54dp" android:layout_marginTop="20dp"
+            android:text="Сохранить изменения" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnToggleDone"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Отметить выполненной" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnDelete"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="Удалить задачу" android:textColor="@color/danger" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,13 @@
+<resources>
+    <color name="bg_screen">#171A23</color>
+    <color name="card_bg">#232735</color>
+    <color name="text_primary">#F0F1F6</color>
+    <color name="text_done">#B1B9CE</color>
+    <color name="border">#424B60</color>
+    <color name="accent">#B7C4FF</color>
+    <color name="accent_green">#9AD8AE</color>
+    <color name="accent_red">#FFB3B7</color>
+    <color name="accent_purple">#DDBAFF</color>
+    <color name="on_accent">#181D32</color>
+    <color name="danger">#FFB3B7</color>
+</resources>

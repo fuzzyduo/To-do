@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.ToDoMock" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_done</item>
+        <item name="colorOutline">@color/border</item>
+        <item name="android:windowBackground">@color/bg_screen</item>
+    </style>
+    <style name="Theme.ToDoMock.Green" parent="Theme.ToDoMock">
+        <item name="colorPrimary">@color/accent_green</item>
+    </style>
+    <style name="Theme.ToDoMock.Red" parent="Theme.ToDoMock">
+        <item name="colorPrimary">@color/accent_red</item>
+    </style>
+    <style name="Theme.ToDoMock.Purple" parent="Theme.ToDoMock">
+        <item name="colorPrimary">@color/accent_purple</item>
+    </style>
+</resources>
